@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Judul Aplikasi Anda</title> Erzapro Wedding Planner
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://script.google.com/macros/s/AKfycbwHQFhbwuPWKbyPxuGjsmxnuXfY0y1-iYP7JW62V5d1wyUBzpedmzFqJxptk-x_kqri/exec"></iframe>
+</body>
+</html>
